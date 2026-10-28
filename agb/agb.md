@@ -37,7 +37,7 @@ Die Parteien sind sich darüber einig, dass die Website (Online-Software) mit de
 7. Sollte der Mieter andere Domain-Typen beauftragen (z.B. .com, .org, .net, .info), wird insgesamt unter Berücksichtigung der jeweils gültigen Vergaberichtlinien verfahren. Zusatzkosten werden dem Mieter vor Registrierung angezeigt.
 
 ### § 8 Laufzeit, Kündigung
-1. Der Vertrag beginnt mit Unterzeichnung oder mit als Mietbeginn gekennzeichnetem Datum im Mietvertrag und läuft auf unbestimmte Zeit, mindestens jedoch 24 Monate, sofern im Mietvertrag nicht anders vereinbart. Sollte keine der Vertragsparteien mit einer Frist von einem Monat vor Laufzeitende per Email oder Brief kündigen, so verlängert sich die Laufzeit stillschweigend um weitere 12 Monate.
+1. Der Vertrag beginnt mit Unterzeichnung oder mit als Mietbeginn gekennzeichnetem Datum im Mietvertrag und läuft auf unbestimmte Zeit, mindestens jedoch 12 Monate, sofern im Mietvertrag nicht anders vereinbart. Sollte keine der Vertragsparteien mit einer Frist von einem Monat vor Laufzeitende per Email oder Brief kündigen, so verlängert sich die Laufzeit stillschweigend um weitere 12 Monate.
 2. Das Recht zur Kündigung aus wichtigem Grund bleibt hiervon unberührt.
 3. Neben dem Sonderkündigungsrecht, kann der Vermieter Schadenersatz aus dem vorzeitigen Vertragsende verlangen.
 4. BHP Solutions behält sich das Recht vor, den Vertrag fristlos zu beenden, wenn der Kunde mit mehr als 2 Monatsbeiträgen in Rückstand gerät.
@@ -76,7 +76,7 @@ Der Kunde hat das Recht, erstellte Text- und Bildinhalte auch über die Mietdaue
 4. Dem Kunden ist ferner bekannt, dass für alle Teilnehmer im Übertragungsweg des Internets die theoretische Möglichkeit besteht, von in Übermittlung befindlichen Daten ohne Berechtigung Kenntnis zu erlangen.
 
 ### § 16 Laufzeit, Kündigung
-1. Der Vertrag beginnt mit Unterzeichnung oder dem mit als Vertragsbeginn gekennzeichnetem Datum im Vertrag und läuft auf unbestimmte Zeit, mindestens jedoch 12 Monate. Sollte keine der Vertragsparteien mit einer Frist von einem Monat vor Laufzeitende per Email oder Brief kündigen, so verlängert sich die Laufzeit stillschweigend um weitere 12 Monate.
+1. Der Vertrag beginnt mit Unterzeichnung oder dem mit als Vertragsbeginn gekennzeichnetem Datum im Vertrag und läuft auf unbestimmte Zeit, mindestens jedoch 12 Monate, sofern im Vertrag nicht anders vereinbart. Sollte keine der Vertragsparteien mit einer Frist von einem Monat vor Laufzeitende per Email oder Brief kündigen, so verlängert sich die Laufzeit stillschweigend um weitere 12 Monate.
 2. Das Recht zur Kündigung aus wichtigem Grund bleibt hiervon unberührt.
 3. Neben dem Sonderkündigungsrecht, kann der Vermieter Schadenersatz aus dem vorzeitigen Vertragsende verlangen.
 4. BHP Solutions behält sich das Recht vor, den Vertrag fristlos zu beenden, wenn der Kunde mit mehr als 2 Monatsbeiträgen in Rückstand gerät.
@@ -111,7 +111,7 @@ Der Kunde hat seine Anforderungen, Inhalte und Daten unverzüglich nach Auftrags
 2. Bei Inhalten, die gegen gesetzliche Vorschriften oder gute Sitten verstoßen, kann BHP Solutions den Zugang zur Software sperren oder die Inhalte ohne Ankündigung entfernen.
 
 ### § 23 Laufzeit, Kündigung, Datenexport
-1. Der Vertrag beginnt mit Unterzeichnung oder dem mit als Vertragsbeginn gekennzeichnetem Datum im Softwarevertrag und läuft auf unbestimmte Zeit, mindestens jedoch 24 Monate, sofern im Softwarevertrag nicht anders vereinbart. Sollte keine der Vertragsparteien mit einer Frist von einem Monat vor Laufzeitende per Email oder Brief kündigen, so verlängert sich die Laufzeit stillschweigend um weitere 12 Monate.
+1. Der Vertrag beginnt mit Unterzeichnung oder dem mit als Vertragsbeginn gekennzeichnetem Datum im Softwarevertrag und läuft auf unbestimmte Zeit, mindestens jedoch 12 Monate, sofern im Softwarevertrag nicht anders vereinbart. Sollte keine der Vertragsparteien mit einer Frist von einem Monat vor Laufzeitende per Email oder Brief kündigen, so verlängert sich die Laufzeit stillschweigend um weitere 12 Monate.
 2. Das Recht zur Kündigung aus wichtigem Grund bleibt hiervon unberührt.
 3. Neben dem Sonderkündigungsrecht, kann BHP Solutions Schadenersatz aus dem vorzeitigen Vertragsende verlangen.
 4. BHP Solutions behält sich das Recht vor, den Vertrag fristlos zu beenden, wenn der Kunde mit mehr als 2 Monatsbeiträgen in Rückstand gerät.
