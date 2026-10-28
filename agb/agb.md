@@ -20,6 +20,7 @@ Die Parteien sind sich darüber einig, dass die Website (Online-Software) mit de
 1. In dem Mietangebot sind Leistungen Dritter für Hosting, E-Mail-Übertragung und Domain enthalten. Der Provider für Hosting und E-Mail-Übertragung garantiert oftmals eine Verfügbarkeit der Server und damit der Inhalte und gespeicherten E-Mail-Nachrichten von 99% im Jahresmittel. BHP Solutions übernimmt keine Gewähr für die ununterbrochene Verfügbarkeit von Daten.
 2. Eine Haftung von BHP Solutions für durch technisch bedingte Ausfälle, verursachte Datenverluste, abgebrochene Datenübertragungen oder sonstigen Problemen in diesem Zusammenhang ist ausgeschlossen.
 3. Dem Mieter ist bekannt, dass bei einigen Diensten darüber hinaus wetterbedingte Einschränkungen der Verfügbarkeit auftreten können, die keinen Mangel darstellen (z. B. Gewitter). Eine Wartung kann daher ebenfalls für eine gewisse Zeit nicht sofort erfolgen, sondern dann erst nach Behebung der technischen Probleme durch Dritte.
+4. BHP Solutions trifft für den Betrieb der Website angemessene technische und organisatorische Sicherheitsmaßnahmen nach dem Stand der Technik, insbesondere eine durchgehend verschlüsselte Datenübertragung, Zugriffsbeschränkungen, Schutz vor Überlastung und Angriffen (z. B. durch Begrenzung von Anfragen), regelmäßige Datensicherungen sowie das zeitnahe Einspielen von Sicherheitsupdates. Soweit ein Auftragsverarbeitungsvertrag geschlossen wurde, ergeben sich Einzelheiten aus den technischen und organisatorischen Maßnahmen (TOM) als dessen Anlage. Eine absolute Sicherheit gegen Angriffe Dritter kann nicht gewährleistet werden.
 
 ### § 6 Haftung, Inhalt der Website
 1. Für den Inhalt der Webpräsenz haftet allein der Mieter. Der Mieter stellt BHP Solutions ausdrücklich von der Haftung für interne Inhalte frei.
@@ -102,9 +103,11 @@ Der Kunde hat seine Anforderungen, Inhalte und Daten unverzüglich nach Auftrags
 3. Soweit im Rahmen des Betriebs personenbezogene Daten im Auftrag des Kunden verarbeitet werden, schließen die Parteien einen gesonderten Vertrag zur Auftragsverarbeitung gemäß Art. 28 DSGVO.
 
 ### § 21 Betrieb, Verfügbarkeit, verantwortungsbereiche Dritter
-1. Für den Betrieb der Software können Leistungen Dritter für Hosting und Infrastruktur (z. B. Laravel Cloud) in Anspruch genommen werden. BHP Solutions übernimmt keine Gewähr für die ununterbrochene Verfügbarkeit der Software und der Daten.
-2. Eine Haftung von BHP Solutions für durch technisch bedingte Ausfälle, verursachte Datenverluste, abgebrochene Datenübertragungen oder sonstigen Problemen in diesem Zusammenhang ist ausgeschlossen.
-3. Dem Kunden ist bekannt, dass Wartungsarbeiten sowie Störungen bei Drittanbietern zu vorübergehenden Einschränkungen der Verfügbarkeit führen können, die keinen Mangel darstellen.
+1. BHP Solutions übernimmt den Betrieb der Software. Hierfür können Leistungen Dritter für Hosting und Infrastruktur (z. B. Laravel Cloud) in Anspruch genommen werden.
+2. BHP Solutions garantiert eine Verfügbarkeit der Software von 99 % im Jahresmittel. Maßgeblich ist die Erreichbarkeit der Software am Übergabepunkt des Rechenzentrums in das Internet.
+3. Bei der Berechnung der Verfügbarkeit bleiben unberücksichtigt: rechtzeitig angekündigte Wartungsarbeiten, Ausfälle durch höhere Gewalt, Störungen außerhalb des Einflussbereichs von BHP Solutions (z. B. der Internetverbindung des Kunden) sowie vom Kunden verursachte Ausfälle.
+4. Eine Haftung von BHP Solutions für technisch bedingte Ausfälle, Datenverluste, abgebrochene Datenübertragungen oder sonstige Probleme in diesem Zusammenhang ist ausgeschlossen, soweit diese die zugesicherte Verfügbarkeit nicht unterschreiten oder von BHP Solutions nicht zu vertreten sind.
+5. BHP Solutions trifft für den Betrieb der Software angemessene technische und organisatorische Sicherheitsmaßnahmen nach dem Stand der Technik, insbesondere eine durchgehend verschlüsselte Datenübertragung, Zugriffsbeschränkungen, Schutz vor Überlastung und Angriffen (z. B. durch Begrenzung von Anfragen), regelmäßige Datensicherungen sowie das zeitnahe Einspielen von Sicherheitsupdates. Einzelheiten ergeben sich aus den technischen und organisatorischen Maßnahmen (TOM) als Anlage zum Auftragsverarbeitungsvertrag. Eine absolute Sicherheit gegen Angriffe Dritter kann nicht gewährleistet werden.
 
 ### § 22 Haftung, Inhalte
 1. Für die Inhalte und Daten, die der Kunde in die Software einbringt, haftet allein der Kunde. Der Kunde stellt BHP Solutions ausdrücklich von der Haftung für diese Inhalte frei.
